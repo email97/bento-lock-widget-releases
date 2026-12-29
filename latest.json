@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "releaseDate": "2026-12-29",
+  "releaseNotes": "초기 릴리스 · 1탭 인앱 자동 업데이트 연동",
+  "apkUrl": "https://github.com/email97/bento-lock-widget-releases/releases/download/v1.1.0/bento-lock-widget-v1.1.0.apk",
+  "sha256": "926301636c377d9b11db3ab280bacb48afbc20f3fc7caab2cc7602d68a5b8af5"
+}
